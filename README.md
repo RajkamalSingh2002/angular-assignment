@@ -37,7 +37,7 @@ as you interact with it.
 You'll need Node.js and Angular CLI installed first.
 
 ```bash
-git clone [your repo URL here]
+git clone https://github.com/RajkamalSingh2002/angular-assignment
 cd angular-assignment
 npm install
 ng serve
